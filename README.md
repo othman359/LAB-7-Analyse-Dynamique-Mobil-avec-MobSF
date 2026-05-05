@@ -17,7 +17,14 @@ Cette étape consiste à déployer et lancer MobSF (Mobile Security Framework) v
 <img width="1919" height="445" alt="image" src="https://github.com/user-attachments/assets/d05a9524-6ae3-444a-838b-0106d9fc9566" />
 <img width="824" height="398" alt="image" src="https://github.com/user-attachments/assets/d373fb6a-d952-408f-ba85-687985ce6da9" />
 
-Étape 5 : Téléchargement de l’APK DIVA : 
+Étape 5 : Téléchargement de l’APK DIVA (y a juste le téléchargement )
+
+Étape 6 : Analyse Statique + Dynamique de DIVA : 
+
+<img width="1919" height="896" alt="image" src="https://github.com/user-attachments/assets/41b81ba5-dbd0-4503-8465-8be14e223bff" />
+<img width="510" height="786" alt="image" src="https://github.com/user-attachments/assets/761083de-4b1a-4792-96a9-b4f7da1fc8ad" />
+
+
 
 
 
